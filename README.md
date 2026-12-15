@@ -1,4 +1,4 @@
-# Zuno Medical Assistant Robot UI
+﻿# Zuno Medical Assistant Robot UI
 
 A complete, responsive, hospital-grade web interface for the Zuno medical assistant robot. Built with React and Tailwind CSS, designed for patient interaction, health monitoring, token generation, voice-assisted tasks, and report delivery.
 
