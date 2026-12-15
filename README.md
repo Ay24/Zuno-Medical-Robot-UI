@@ -2,7 +2,7 @@
 
 A complete, responsive, hospital-grade web interface for the Zuno medical assistant robot. Built with React and Tailwind CSS, designed for patient interaction, health monitoring, token generation, voice-assisted tasks, and report delivery.
 
-## 🎯 Purpose
+## Purpose
 
 This UI is designed for:
 - On-screen interaction with patients in clinics or hospital wards
@@ -11,60 +11,60 @@ This UI is designed for:
 - Issuing department-specific tokens
 - Displaying alerts, QR codes, and reports
 
-## 🖥️ Features
+## Features
 
-### ✅ Header (Fixed Top)
+### Header (Fixed Top)
 - Zuno logo and robot icon
 - Real-time date and time display
 - Token summary and patient status badge
 - Dark mode toggle
 
-### ✅ Patient Information
+### Patient Information
 - Editable patient details (name, age, Aadhaar ID, phone, visit type)
 - Toggle between "Patient" and "Applying for Patient"
 - Validation and status indicators
 
-### ✅ Vitals Dashboard
+### Vitals Dashboard
 - Six animated health vital cards:
-  - Temperature (98.4°F 🌡️)
-  - Heart Rate (78 BPM ❤️)
-  - SpO₂ (96% 🫁)
-  - Blood Glucose (102 mg/dL 🩸)
-  - Height (172 cm 📏)
-  - Weight (68 kg ⚖️)
+ - Temperature (98.4°F)
+ - Heart Rate (78 BPM)
+ - SpO₂ (96%)
+ - Blood Glucose (102 mg/dL)
+ - Height (172 cm)
+ - Weight (68 kg)
 - Real-time status indicators (normal/warning/critical)
 - Last updated timestamps
 
-### ✅ Auto-Assumption Report
+### Auto-Assumption Report
 - AI-powered health analysis
 - Status indicators (stable/warning/critical)
 - Action buttons: Refresh, Download PDF, Send to EMR
 - Alert system for critical vitals
 
-### ✅ Token Generator
+### Token Generator
 - Symptom selection (up to 3 symptoms)
 - Department recommendation based on symptoms
 - Emergency mode toggle
 - Token generation with QR code
 - Queue management
 
-### ✅ Voice Command Assistant
+### Voice Command Assistant
 - Floating microphone button
 - Voice recognition simulation
 - Example commands modal
 - Quick action shortcuts
 
-### ✅ Navigation System
+### Navigation System
 - Bottom navigation tabs
 - Five main sections: Home, Vitals, Reports, Token, Commands
 - Responsive design with active state indicators
 
-### ✅ Past Records
+### Past Records
 - Search by Aadhaar ID, Token ID, or Phone Number
 - Patient visit history
 - Download and view detailed reports
 
-## 🎨 Design System
+## Design System
 
 ### Colors
 - **Primary**: `#005C9D` (Hospital Blue)
@@ -84,7 +84,7 @@ This UI is designed for:
 - Hover effects (`hover:scale-[1.02]`)
 - Smooth transitions (`duration-200`, `ease-in-out`)
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 - **Frontend**: React 18.3.1
 - **Styling**: Tailwind CSS 4.1.11
@@ -92,32 +92,32 @@ This UI is designed for:
 - **PostCSS**: Autoprefixer, PostCSS
 - **Development**: Modern JavaScript (ES6+)
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 /zuno-ui/
 ├── /public/
-│   └── index.html
+│ └── index.html
 ├── /src/
-│   ├── /components/
-│   │   ├── Header.jsx
-│   │   ├── PatientInfo.jsx
-│   │   ├── Vitals.jsx
-│   │   ├── AutoReport.jsx
-│   │   ├── TokenGenerator.jsx
-│   │   ├── VoiceAssistant.jsx
-│   │   ├── PastRecords.jsx
-│   │   └── NavigationTabs.jsx
-│   ├── App.jsx
-│   ├── index.jsx
-│   └── index.css
+│ ├── /components/
+│ │ ├── Header.jsx
+│ │ ├── PatientInfo.jsx
+│ │ ├── Vitals.jsx
+│ │ ├── AutoReport.jsx
+│ │ ├── TokenGenerator.jsx
+│ │ ├── VoiceAssistant.jsx
+│ │ ├── PastRecords.jsx
+│ │ └── NavigationTabs.jsx
+│ ├── App.jsx
+│ ├── index.jsx
+│ └── index.css
 ├── tailwind.config.js
 ├── postcss.config.js
 ├── package.json
 └── README.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js (v14 or higher)
@@ -126,23 +126,23 @@ This UI is designed for:
 ### Installation
 
 1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd zuno-ui
-   ```
+ ```bash
+ git clone <repository-url>
+ cd zuno-ui
+ ```
 
 2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+ ```bash
+ npm install
+ ```
 
 3. **Start the development server**
-   ```bash
-   npm start
-   ```
+ ```bash
+ npm start
+ ```
 
 4. **Open your browser**
-   Navigate to `http://localhost:3000`
+ Navigate to `http://localhost:3000`
 
 ### Build for Production
 
@@ -150,7 +150,7 @@ This UI is designed for:
 npm run build
 ```
 
-## 🎮 Usage
+## Usage
 
 ### Navigation
 - Use the bottom navigation tabs to switch between sections
@@ -175,7 +175,7 @@ npm run build
 3. View patient history
 4. Download reports as needed
 
-## 🔧 Configuration
+## Configuration
 
 ### Tailwind CSS
 The design system is configured in `tailwind.config.js` with custom colors, fonts, and animations.
@@ -189,7 +189,7 @@ The UI is fully responsive and works on:
 - Tablet (768px - 1023px)
 - Mobile (320px - 767px)
 
-## 🚨 Edge Cases Handled
+## Edge Cases Handled
 
 - **Symptom Selection**: Maximum 3 symptoms with alert
 - **Missing Vitals**: Skeleton loaders and "Awaiting Data" states
@@ -198,7 +198,7 @@ The UI is fully responsive and works on:
 - **Network Issues**: Graceful error handling
 - **Accessibility**: Keyboard navigation and screen reader support
 
-## 🎯 Demo Features
+## Demo Features
 
 ### Interactive Elements
 - Real-time clock updates
@@ -213,7 +213,7 @@ The UI is fully responsive and works on:
 - Phone: +91 9876543210
 - Visit Type: Follow-up
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Real-time vitals integration
 - Actual voice recognition API
@@ -223,11 +223,11 @@ The UI is fully responsive and works on:
 - Multi-language support
 - Advanced analytics dashboard
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -235,10 +235,11 @@ This project is licensed under the MIT License.
 4. Test thoroughly
 5. Submit a pull request
 
-## 📞 Support
+## Support
 
 For support and questions, please contact the development team.
 
 ---
 
 **Zuno Medical Assistant Robot UI** - Revolutionizing healthcare interaction through intelligent design and seamless user experience. 
+
