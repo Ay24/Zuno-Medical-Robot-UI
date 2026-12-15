@@ -1,0 +1,23 @@
+node_modules/
+dist/
+build/
+.vite/
+*.log
+.DS_Store
+.vscode/
+# Secrets & Credentials
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.pfx
+google-services.json
+GoogleService-Info.plist
+*serviceAccount*.json
+*firebase-adminsdk*.json
+local.properties
+android/local.properties
